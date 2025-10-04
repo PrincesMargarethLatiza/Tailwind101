@@ -1,0 +1,5 @@
+@import "tailwindcss";
+
+.gradient-bg{
+    background-color: linear-gradient(to right, #d1fffd, #69fff3, #15b8c7);
+}
