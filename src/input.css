@@ -1,5 +1,40 @@
 @import "tailwindcss";
 
-.gradient-bg{
-    background-color: linear-gradient(to right, #d1fffd, #69fff3, #15b8c7);
+
+.h1{
+    @apply font-light font-mono;
+}
+.name{
+    @apply font-bold text-2xl text-purple-500 md:text-purple-400 lg:text-purple-600  xl:text-purple-600 font-mono animate-bounce;
+}
+.container{
+    @apply text-center pt-3 bg-amber-100 md:border-2   shadow-inner md:mx-10 md:rounded  md:mt-5  lg:rounded-tl-2xl lg:rounded-tr-2xl lg:mx-15 xl:mx-20 xl:rounded-2xl ;
+}
+
+.background-color{
+    @apply bg-linear-60 from-teal-200 to-teal-400;
+}
+
+.section{
+    @apply text-sm italic text-teal-900  border-b-gray-500  pb-3 shadow-md;
+}
+
+.font-decor{
+    @apply underline underline-offset-3 decoration-2 decoration-gray-500;
+}
+
+.font{
+    @apply text-center mb-10 mt-5 font-bold;
+}
+
+.article{
+    @apply grid grid-cols-1 gap-5 space-x-20 sm:grid-cols-1 sm:items-center md:grid-cols-3 lg:grid-cols-4 text-center justify-center ml-20 mx-5 my-5 ;
+}
+
+.circle{
+    @apply  sm:grid-cols-1 bg-teal-100 h-50 pt-5 rounded-full text-center shadow-lg shadow-amber-100 ;
+}
+
+.p-bg{
+    @apply pb-10 antialiased bg-linear-60 from-teal-200 to-teal-400 pt-5 indent-3 align-middle px-4 md:mx-10 md:border-2  lg:mx-15 xl:mx-20 xl:rounded-2xl
 }
